@@ -17,5 +17,5 @@ modules:
     sources:
       - type: git
         url: "https://github.com/dlippok/photometric-viewer.git"
-        tag: v3.6.0
-        commit: 314d759cb94f63de32958bb12476e7c9716a3ff1
+        tag: v3.7.0
+        commit: 2deef928409de2983d8f1a8ac958b316b57be7ed
